@@ -1,0 +1,5 @@
+Part 2: Vector Add
+Scalar avg ms: 13.605
+Vectorized avg ms: 13.511
+Speedup: 1.007x
+Checksum sample: -0.425

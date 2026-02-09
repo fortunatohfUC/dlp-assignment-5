@@ -1,0 +1,8 @@
+Part 5: Loop-Level Parallelism (OpenMP)
+Max threads available: 8
+Baseline avg ms: 8.999
+OMP SIMD avg ms: 8.820
+OMP PAR+SIMD avg ms: 2.130
+Speedup SIMD: 1.020x
+Speedup PAR+SIMD: 4.225x
+Checksum sample: -124.076

@@ -1,0 +1,6 @@
+Part 3: SIMD Dot Product (AVX2 + FMA)
+Scalar avg ms: 0.506
+AVX2 avg ms: 0.226
+Speedup: 2.242x
+Acc scalar: 16058.057
+Acc avx2: 16057.185

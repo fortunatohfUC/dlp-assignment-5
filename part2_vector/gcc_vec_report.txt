@@ -1,0 +1,74 @@
+vector_add.cpp:22:26: optimized: loop vectorized using 32 byte vectors
+vector_add.cpp:22:26: optimized:  loop versioned for vectorization because of possible aliasing
+vector_add.cpp:16:26: optimized: loop vectorized using 32 byte vectors
+vector_add.cpp:16:26: optimized:  loop versioned for vectorization because of possible aliasing
+vector_add.cpp:16:26: optimized: loop vectorized using 32 byte vectors
+vector_add.cpp:16:26: optimized:  loop versioned for vectorization because of possible aliasing
+vector_add.cpp:16:26: optimized: loop vectorized using 16 byte vectors
+vector_add.cpp:22:26: optimized: loop vectorized using 32 byte vectors
+vector_add.cpp:22:26: optimized:  loop versioned for vectorization because of possible aliasing
+vector_add.cpp:22:26: optimized: loop vectorized using 16 byte vectors
+/usr/include/c++/13/bits/new_allocator.h:151:48: missed: statement clobbers memory: _28 = operator new (_27);
+/usr/include/c++/13/bits/stl_algobase.h:931:11: missed: statement clobbers memory: __builtin_memset (__first_29, 0, _25);
+/usr/include/c++/13/bits/stl_vector.h:1910:24: missed: statement clobbers memory: std::__throw_length_error ("cannot create std::vector larger than max_size()");
+/usr/include/c++/13/bits/stl_vector.h:100:4: optimized: basic block part vectorized using 32 byte vectors
+/usr/include/c++/13/bits/new_allocator.h:172:26: missed: statement clobbers memory: operator delete (_7, _15);
+vector_add.cpp:51:26: missed: couldn't vectorize loop
+vector_add.cpp:51:57: missed: not vectorized: no vectype for stmt: _52 = *_87;
+ scalar_type: value_type
+vector_add.cpp:45:23: missed: couldn't vectorize loop
+vector_add.cpp:45:51: missed: statement clobbers memory: add_vectorized.constprop (_55, _51, _64);
+vector_add.cpp:40:23: missed: couldn't vectorize loop
+vector_add.cpp:40:47: missed: statement clobbers memory: add_scalar.constprop (_55, _51, _64);
+vector_add.cpp:31:26: missed: couldn't vectorize loop
+vector_add.cpp:32:14: missed: not vectorized: no vectype for stmt: *_60 = _4;
+ scalar_type: value_type
+vector_add.cpp:25:5: missed: splitting region at control altering definition _94 = std::basic_ostream<char>::_M_insert<double> (&cout, scalar_ms_37);
+vector_add.cpp:29:27: missed: statement clobbers memory: std::vector<float>::vector (&a, 16777216, &D.82206);
+vector_add.cpp:29:33: missed: not vectorized: statement can throw an exception: std::vector<float>::vector (&b, 16777216, &D.82208);
+vector_add.cpp:29:39: missed: not vectorized: statement can throw an exception: std::vector<float>::vector (&c, 16777216, &D.82210);
+vector_add.cpp:37:15: missed: statement clobbers memory: add_scalar.constprop (_55, _51, _64);
+vector_add.cpp:10:35: missed: statement clobbers memory: D.90414 = std::chrono::_V2::system_clock::now ();
+vector_add.cpp:40:47: missed: statement clobbers memory: add_scalar.constprop (_55, _51, _64);
+vector_add.cpp:10:35: missed: statement clobbers memory: D.90434 = std::chrono::_V2::system_clock::now ();
+vector_add.cpp:10:35: missed: statement clobbers memory: D.90430 = std::chrono::_V2::system_clock::now ();
+vector_add.cpp:45:51: missed: statement clobbers memory: add_vectorized.constprop (_55, _51, _64);
+vector_add.cpp:10:35: missed: statement clobbers memory: D.90444 = std::chrono::_V2::system_clock::now ();
+/usr/include/c++/13/ostream:667:18: missed: not vectorized: statement can throw an exception: std::__ostream_insert<char, std::char_traits<char> > (&cout, "Part 2: Vector Add\n", 19);
+/usr/include/c++/13/ostream:667:18: missed: not vectorized: statement can throw an exception: std::__ostream_insert<char, std::char_traits<char> > (&cout, "Scalar avg ms: ", 15);
+/usr/include/c++/13/ostream:223:25: missed: not vectorized: statement can throw an exception: _94 = std::basic_ostream<char>::_M_insert<double> (&cout, scalar_ms_37);
+/usr/include/c++/13/ostream:223:25: missed: splitting region at dominance boundary bb18
+/usr/include/c++/13/ostream:223:25: missed: splitting region at control altering definition _95 = std::basic_ostream<char>::_M_insert<double> (&cout, vec_ms_38);
+/usr/include/c++/13/ostream:667:18: missed: not vectorized: statement can throw an exception: std::__ostream_insert<char, std::char_traits<char> > (_94, "\n", 1);
+/usr/include/c++/13/ostream:667:18: missed: not vectorized: statement can throw an exception: std::__ostream_insert<char, std::char_traits<char> > (&cout, "Vectorized avg ms: ", 19);
+/usr/include/c++/13/ostream:223:25: missed: not vectorized: statement can throw an exception: _95 = std::basic_ostream<char>::_M_insert<double> (&cout, vec_ms_38);
+/usr/include/c++/13/ostream:223:25: missed: splitting region at dominance boundary bb24
+/usr/include/c++/13/ostream:223:25: missed: splitting region at control altering definition _96 = std::basic_ostream<char>::_M_insert<double> (&cout, _10);
+/usr/include/c++/13/ostream:667:18: missed: not vectorized: statement can throw an exception: std::__ostream_insert<char, std::char_traits<char> > (_95, "\n", 1);
+/usr/include/c++/13/ostream:667:18: missed: not vectorized: statement can throw an exception: std::__ostream_insert<char, std::char_traits<char> > (&cout, "Speedup: ", 9);
+/usr/include/c++/13/ostream:223:25: missed: not vectorized: statement can throw an exception: _96 = std::basic_ostream<char>::_M_insert<double> (&cout, _10);
+/usr/include/c++/13/ostream:223:25: missed: splitting region at dominance boundary bb30
+/usr/include/c++/13/ostream:223:25: missed: splitting region at control altering definition _97 = std::basic_ostream<char>::_M_insert<double> (&cout, checksum_158);
+/usr/include/c++/13/ostream:667:18: missed: not vectorized: statement can throw an exception: std::__ostream_insert<char, std::char_traits<char> > (_96, "x\n", 2);
+/usr/include/c++/13/ostream:667:18: missed: not vectorized: statement can throw an exception: std::__ostream_insert<char, std::char_traits<char> > (&cout, "Checksum sample: ", 17);
+/usr/include/c++/13/ostream:223:25: missed: not vectorized: statement can throw an exception: _97 = std::basic_ostream<char>::_M_insert<double> (&cout, checksum_158);
+/usr/include/c++/13/ostream:223:25: missed: splitting region at dominance boundary bb36
+/usr/include/c++/13/ostream:223:25: missed: splitting region at dominance boundary bb40
+/usr/include/c++/13/ostream:667:18: missed: not vectorized: statement can throw an exception: std::__ostream_insert<char, std::char_traits<char> > (_97, "\n", 1);
+/usr/include/c++/13/ostream:667:18: missed: splitting region at dominance boundary bb38
+vector_add.cpp:60:1: missed: statement clobbers memory: std::vector<float>::~vector (&c);
+vector_add.cpp:25:5: missed: not vectorized: statement can throw an exception: resx 16
+vector_add.cpp:60:1: missed: splitting region at dominance boundary bb47
+vector_add.cpp:60:1: missed: statement clobbers memory: std::vector<float>::~vector (&c);
+vector_add.cpp:60:1: missed: statement clobbers memory: std::vector<float>::~vector (&b);
+vector_add.cpp:60:1: missed: statement clobbers memory: std::vector<float>::~vector (&a);
+vector_add.cpp:25:5: missed: splitting region at dominance boundary bb48
+vector_add.cpp:25:5: missed: splitting region at dominance boundary bb49
+vector_add.cpp:25:5: missed: splitting region at dominance boundary bb52
+vector_add.cpp:25:5: missed: splitting region at dominance boundary bb42
+vector_add.cpp:25:5: missed: splitting region at dominance boundary bb43
+vector_add.cpp:25:5: missed: splitting region at dominance boundary bb45
+vector_add.cpp:60:1: missed: statement clobbers memory: std::vector<float>::~vector (&b);
+vector_add.cpp:25:5: missed: not vectorized: statement can throw an exception: resx 11
+vector_add.cpp:60:1: missed: splitting region at dominance boundary bb46
+vector_add.cpp:60:1: missed: statement clobbers memory: std::vector<float>::~vector (&a);
